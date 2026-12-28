@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ils-safeguard-v1';
+const CACHE_NAME = 'ils-safeguard-v2';
 
 // الملفات اللي هتتخزن عشان تشتغل offline
 const PRECACHE = [
