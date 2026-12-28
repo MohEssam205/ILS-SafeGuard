@@ -2133,4 +2133,9 @@ function goHome(){
 if("scrollRestoration" in history){history.scrollRestoration="manual"}
 window.addEventListener("load",function(){window.scrollTo(0,0)});
 window.scrollTo(0,0);
-</script></body></html>
+</script><script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js').catch(function(){});
+  }
+</script>
+</body></html>
